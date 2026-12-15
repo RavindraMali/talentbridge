@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Closed_Date_Required_When_Filled_Or_Clos</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    OR( 
+       ISPICKVAL(Status__c, &quot;Filled&quot;),
+       ISPICKVAL(Status__c, &quot;Closed&quot;)
+       ),
+    ISBLANK(Closed_Date__c)
+)</errorConditionFormula>
+    <errorDisplayField>Closed_Date__c</errorDisplayField>
+    <errorMessage>Clsoed Date is required when the status is filled or Closed.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Hiring_Manager_Must_Belong_To_Client</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+   NOT(ISBLANK(Hiring_Manager__c)),
+    Hiring_Manager__r.AccountId  &lt;&gt; Client__c
+)</errorConditionFormula>
+    <errorDisplayField>Hiring_Manager__c</errorDisplayField>
+    <errorMessage>The Hiring manager must be a contact of the selected client.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Salary_Must_Be_Positive</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR( Min_Salary__c &lt;= 0, Max_Salary__c &lt;= 0)</errorConditionFormula>
+    <errorDisplayField>Min_Salary__c</errorDisplayField>
+    <errorMessage>Salary Values must be greater than Zero.</errorMessage>
+</ValidationRule>
