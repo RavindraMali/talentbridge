@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Candidate__c</members>
+        <members>Job_Requisition__c</members>
+        <members>Placement__c</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>candidate_status</members>
+        <members>Department</members>
+        <members>Job_Res_Status</members>
+        <members>placement_stage</members>
+        <members>Priority</members>
+        <members>Rejection_Reason</members>
+        <members>skill_set</members>
+        <members>Source</members>
+        <members>work_location</members>
+        <name>GlobalValueSet</name>
+    </types>
+    <types>
+        <members>Placement_Set_Unique_Key</members>
+        <name>Flow</name>
+    </types>
+    <types>
+        <members>Candidate__c-Candidate Layout</members>
+        <members>Job_Requisition__c-Job Requisition Layout</members>
+        <members>Placement__c-Placement Layout</members>
+        <name>Layout</name>
+    </types>
+    <types>
+        <members>TalentBridge</members>
+        <name>CustomApplication</name>
+    </types>
+    <types>
+        <members>Candidate__c</members>
+        <members>Job_Requisition__c</members>
+        <members>Placement__c</members>
+        <name>CustomTab</name>
+    </types>
+    
+    <version>66.0</version>
+</Package>
