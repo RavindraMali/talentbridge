@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Experience_within_limits</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(
+    Experience_Years__c &lt; 0,
+    Experience_Years__c &gt; 50,
+    AND(
+    NOT(ISBLANK( Candidate_Age__c )),
+     Experience_Years__c &gt;  Candidate_Age__c - 16
+    )
+)</errorConditionFormula>
+    <errorDisplayField>Experience_Years__c</errorDisplayField>
+    <errorMessage>Experience must be between 0 and 50 and consistant with candidate&apos;s age.</errorMessage>
+</ValidationRule>

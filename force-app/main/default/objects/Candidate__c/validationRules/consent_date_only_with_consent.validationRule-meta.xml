@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>consent_date_only_with_consent</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT( GDPR_Consent__c ),NOT(ISBLANK( Consent_Date__c )))</errorConditionFormula>
+    <errorDisplayField>Consent_Date__c</errorDisplayField>
+    <errorMessage>Clear the consent date when consent is not given.</errorMessage>
+</ValidationRule>

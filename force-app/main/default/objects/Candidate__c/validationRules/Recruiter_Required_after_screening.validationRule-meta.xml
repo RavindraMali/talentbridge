@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Recruiter_Required_after_screening</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+ ISBLANK( Assigned_Recruiter__c ),
+ OR(
+    ISPICKVAL( Status__c , &quot;Screening&quot;),
+    ISPICKVAL( Status__c , &quot;Interview&quot;),
+    ISPICKVAL( Status__c , &quot;Placed&quot;)
+
+  )
+)</errorConditionFormula>
+    <errorDisplayField>Assigned_Recruiter__c</errorDisplayField>
+    <errorMessage>Assigned a recruiter before moving the candidate forward.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>consent_required_to_progress</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  NOT( GDPR_Consent__c ),
+  NOT(
+    OR(
+      ISPICKVAL( Status__c , &quot;New&quot;),
+      ISPICKVAL( Status__c , &quot;Rejected&quot;),
+      ISPICKVAL( Status__c , &quot;Inactive&quot;)
+    )
+ )
+)</errorConditionFormula>
+    <errorDisplayField>GDPR_Consent__c</errorDisplayField>
+    <errorMessage>Without GDPR Consent, a candidate can pnly be NEW ,Rejected, Inactive.</errorMessage>
+</ValidationRule>

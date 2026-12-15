@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>consent_date_not_in_future</fullName>
+    <active>true</active>
+    <errorConditionFormula>Consent_Date__c &gt; TODAY()</errorConditionFormula>
+    <errorDisplayField>Consent_Date__c</errorDisplayField>
+    <errorMessage>Consent Date cannot be in the future.</errorMessage>
+</ValidationRule>

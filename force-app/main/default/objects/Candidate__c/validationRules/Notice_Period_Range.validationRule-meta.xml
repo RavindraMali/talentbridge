@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Notice_Period_Range</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND( 
+   NOT( 
+       ISBLANK(Notice_Period_Days__c )
+   ),
+   OR(
+       Notice_Period_Days__c &lt; 0, Notice_Period_Days__c &gt; 180
+  )
+)</errorConditionFormula>
+    <errorDisplayField>Notice_Period_Days__c</errorDisplayField>
+    <errorMessage>Notice Period must be between 0 and 180 days.</errorMessage>
+</ValidationRule>
