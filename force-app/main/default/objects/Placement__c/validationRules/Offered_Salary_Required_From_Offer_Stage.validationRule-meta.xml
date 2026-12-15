@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Offered_Salary_Required_From_Offer_Stage</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    OR(ISPICKVAL( Stage__c , &quot;Offered&quot;),ISPICKVAL( Stage__c , &quot;Placed&quot; )),
+    ISBLANK( Offered_Salary__c )
+)</errorConditionFormula>
+    <errorDisplayField>Offered_Salary__c</errorDisplayField>
+    <errorMessage>Offered salary is required at the Offered and Placed stages.</errorMessage>
+</ValidationRule>

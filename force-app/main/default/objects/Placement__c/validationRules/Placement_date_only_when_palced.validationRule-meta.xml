@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Placement_date_only_when_palced</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  NOT(ISBLANK( Placement_Date__c )),
+  NOT(ISPICKVAL( Stage__c , &quot;Placed&quot;))
+)</errorConditionFormula>
+    <errorDisplayField>Placement_Date__c</errorDisplayField>
+    <errorMessage>Clear the placement date unless the stage is placed.</errorMessage>
+</ValidationRule>

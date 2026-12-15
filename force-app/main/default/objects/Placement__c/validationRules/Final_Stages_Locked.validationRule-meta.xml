@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Final_Stages_Locked</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  ISCHANGED(Stage__c),
+  OR(
+    ISPICKVAL(PRIORVALUE(Stage__c), &quot;Placed&quot;),
+    ISPICKVAL(PRIORVALUE(Stage__c), &quot;Rejected&quot;),
+    ISPICKVAL(PRIORVALUE(Stage__c), &quot;Withdrawn&quot;)
+  )
+)</errorConditionFormula>
+    <errorDisplayField>Stage__c</errorDisplayField>
+    <errorMessage>Placed, Rejected and Withdrawn are final stages and cannot be changed.</errorMessage>
+</ValidationRule>

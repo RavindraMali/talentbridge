@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Offered_Salary_Within_Requisition_Range</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+ NOT(ISBLANK( Offered_Salary__c )),
+ OR( Offered_Salary__c &lt;  Job_Requisition__r.Min_Salary__c ,
+      Offered_Salary__c &gt;  Job_Requisition__r.Max_Salary__c 
+ )
+)</errorConditionFormula>
+    <errorDisplayField>Offered_Salary__c</errorDisplayField>
+    <errorMessage>Offered salary must be within requistion&apos;s salary range.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Placement_date_valid_range</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+ NOT(ISBLANK( Placement_Date__c )),
+ OR(  Placement_Date__c &lt;  Applied_Date__c  ,  Placement_Date__c &gt;  TODAY() )
+)</errorConditionFormula>
+    <errorDisplayField>Placement_Date__c</errorDisplayField>
+    <errorMessage>Placement date can&apos;t be before applied date or in the future date.</errorMessage>
+</ValidationRule>

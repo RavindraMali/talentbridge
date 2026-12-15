@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Requisition_Must_Be_Open</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+ISNEW(),
+NOT(ISPICKVAL( Job_Requisition__r.Status__c , &quot;Open&quot;))
+)</errorConditionFormula>
+    <errorMessage>Placement can only be created for open requisitions.</errorMessage>
+</ValidationRule>

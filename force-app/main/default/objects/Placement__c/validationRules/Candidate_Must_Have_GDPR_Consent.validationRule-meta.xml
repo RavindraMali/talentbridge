@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Candidate_Must_Have_GDPR_Consent</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+ ISNEW(),
+ NOT( Candidate__r.GDPR_Consent__c )
+)</errorConditionFormula>
+    <errorMessage>This candidate has not given GDPR consent, so a placement cannot be created.</errorMessage>
+</ValidationRule>
