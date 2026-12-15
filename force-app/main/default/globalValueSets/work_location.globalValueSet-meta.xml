@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Ahmedabad</fullName>
+        <default>false</default>
+        <label>Ahmedabad</label>
+    </customValue>
+    <customValue>
+        <fullName>Bangalore</fullName>
+        <default>false</default>
+        <label>Bangalore</label>
+    </customValue>
+    <customValue>
+        <fullName>Delhi</fullName>
+        <default>false</default>
+        <label>Delhi</label>
+    </customValue>
+    <customValue>
+        <fullName>Hyderabad</fullName>
+        <default>false</default>
+        <label>Hyderabad</label>
+    </customValue>
+    <customValue>
+        <fullName>Mumbai</fullName>
+        <default>false</default>
+        <label>Mumbai</label>
+    </customValue>
+    <customValue>
+        <fullName>Pune</fullName>
+        <default>false</default>
+        <label>Pune</label>
+    </customValue>
+    <customValue>
+        <fullName>Remote</fullName>
+        <default>false</default>
+        <label>Remote</label>
+    </customValue>
+    <customValue>
+        <fullName>Surat</fullName>
+        <default>false</default>
+        <label>Surat</label>
+    </customValue>
+    <masterLabel>work location</masterLabel>
+    <sorted>true</sorted>
+</GlobalValueSet>

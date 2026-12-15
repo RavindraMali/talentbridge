@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Applied</fullName>
+        <default>true</default>
+        <label>Applied</label>
+    </customValue>
+    <customValue>
+        <fullName>Interview</fullName>
+        <default>false</default>
+        <label>Interview</label>
+    </customValue>
+    <customValue>
+        <fullName>Offered</fullName>
+        <default>false</default>
+        <label>Offered</label>
+    </customValue>
+    <customValue>
+        <fullName>Placed</fullName>
+        <default>false</default>
+        <label>Placed</label>
+    </customValue>
+    <customValue>
+        <fullName>Rejected</fullName>
+        <default>false</default>
+        <label>Rejected</label>
+    </customValue>
+    <customValue>
+        <fullName>Shortlisted</fullName>
+        <default>false</default>
+        <label>Shortlisted</label>
+    </customValue>
+    <customValue>
+        <fullName>Withdrarn</fullName>
+        <default>false</default>
+        <label>Withdrarn</label>
+    </customValue>
+    <masterLabel>placement stage</masterLabel>
+    <sorted>true</sorted>
+</GlobalValueSet>

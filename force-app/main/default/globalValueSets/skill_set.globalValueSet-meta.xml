@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Accounting</fullName>
+        <default>false</default>
+        <label>Accounting</label>
+    </customValue>
+    <customValue>
+        <fullName>Administration</fullName>
+        <default>false</default>
+        <label>Administration</label>
+    </customValue>
+    <customValue>
+        <fullName>Customer Service</fullName>
+        <default>false</default>
+        <label>Customer Service</label>
+    </customValue>
+    <customValue>
+        <fullName>Data Analysis</fullName>
+        <default>false</default>
+        <label>Data Analysis</label>
+    </customValue>
+    <customValue>
+        <fullName>DevOps</fullName>
+        <default>false</default>
+        <label>DevOps</label>
+    </customValue>
+    <customValue>
+        <fullName>HR Management</fullName>
+        <default>false</default>
+        <label>HR Management</label>
+    </customValue>
+    <customValue>
+        <fullName>Java</fullName>
+        <default>false</default>
+        <label>Java</label>
+    </customValue>
+    <customValue>
+        <fullName>JavaScript</fullName>
+        <default>false</default>
+        <label>JavaScript</label>
+    </customValue>
+    <customValue>
+        <fullName>Logistics</fullName>
+        <default>false</default>
+        <label>Logistics</label>
+    </customValue>
+    <customValue>
+        <fullName>PHP</fullName>
+        <default>false</default>
+        <label>PHP</label>
+    </customValue>
+    <customValue>
+        <fullName>Project Management</fullName>
+        <default>false</default>
+        <label>Project Management</label>
+    </customValue>
+    <customValue>
+        <fullName>Python</fullName>
+        <default>false</default>
+        <label>Python</label>
+    </customValue>
+    <customValue>
+        <fullName>QA Testing</fullName>
+        <default>false</default>
+        <label>QA Testing</label>
+    </customValue>
+    <customValue>
+        <fullName>React</fullName>
+        <default>false</default>
+        <label>React</label>
+    </customValue>
+    <customValue>
+        <fullName>Ruby on Rails</fullName>
+        <default>false</default>
+        <label>Ruby on Rails</label>
+    </customValue>
+    <customValue>
+        <fullName>Sales</fullName>
+        <default>false</default>
+        <label>Sales</label>
+    </customValue>
+    <customValue>
+        <fullName>Salesforce</fullName>
+        <default>false</default>
+        <label>Salesforce</label>
+    </customValue>
+    <customValue>
+        <fullName>SQL</fullName>
+        <default>false</default>
+        <label>SQL</label>
+    </customValue>
+    <masterLabel>skill set</masterLabel>
+    <sorted>true</sorted>
+</GlobalValueSet>

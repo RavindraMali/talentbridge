@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Candidate withdrew</fullName>
+        <default>false</default>
+        <label>Candidate withdrew</label>
+    </customValue>
+    <customValue>
+        <fullName>Client rejected</fullName>
+        <default>false</default>
+        <label>Client rejected</label>
+    </customValue>
+    <customValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </customValue>
+    <customValue>
+        <fullName>Salary expectation</fullName>
+        <default>false</default>
+        <label>Salary expectation</label>
+    </customValue>
+    <customValue>
+        <fullName>Skills mismatch</fullName>
+        <default>false</default>
+        <label>Skills mismatch</label>
+    </customValue>
+    <masterLabel>Rejection Reason</masterLabel>
+    <sorted>true</sorted>
+</GlobalValueSet>
