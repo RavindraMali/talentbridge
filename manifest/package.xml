@@ -4,6 +4,7 @@
         <members>Candidate__c</members>
         <members>Job_Requisition__c</members>
         <members>Placement__c</members>
+        <members>Candidate_Column__mdt</members>
         <name>CustomObject</name>
     </types>
     <types>
@@ -38,6 +39,9 @@
         <members>Placement__c</members>
         <name>CustomTab</name>
     </types>
-    
+    <types>
+        <members>*</members>
+        <name>CustomMetadata</name>
+    </types>
     <version>66.0</version>
 </Package>
