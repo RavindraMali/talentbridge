@@ -1,0 +1,24 @@
+<template>
+    <lightning-modal-header label={modalTitle}></lightning-modal-header>
+    <lightning-modal-body>
+        <p class="slds-var-m-bottom_small" >Candidate : <strong>{candidateName}</strong></p>
+        <lightning-combobox 
+        label="Open requisition" 
+        placeholder="Select a requisition" 
+        options={options}
+        value={requisitionId}
+        onchange={handleChange}
+        required >
+    </lightning-combobox>
+    <template lwc:if={errorMessage}>
+        <div class="slds-text-color_error slds-var-m-top_small">
+            {errorMessage}
+        </div>
+    </template>
+    </lightning-modal-body>
+    <lightning-modal-footer>
+        <lightning-button label="Cancel" onclick={handleCancel} class="slds-var-m-right_x-small"></lightning-button>
+        <lightning-button variant="brand" label="Create" onclick={handleCreate} disabled={isSaveDisabled}></lightning-button>
+    </lightning-modal-footer>
+    
+</template>
