@@ -1,4 +1,7 @@
 import { LightningElement, wire } from 'lwc';
+import { NavigationMixin } from 'lightning/navigation';
+import { ShowToastEvent } from 'lightning/platformShowToastEvent';
+import PlacementModal from 'c/placementModal';
 import {getObjectInfo, getPicklistValues} from 'lightning/uiObjectInfoApi';
 import CANDIDATE_OBJECT from '@salesforce/schema/Candidate__c';
 import LOCATION_FIELD from '@salesforce/schema/Candidate__c.Location__c';
@@ -6,8 +9,11 @@ import searchCandidates from '@salesforce/apex/CandidateController.searchCandida
 import getColumnConfig from '@salesforce/apex/CandidateController.getColumnConfig';
 const DEBOUNCE_MS = 300;
 const STORAGE_KEY = 'talentbridge.candidateSearch.columns';
-
-export default class CandidateSearch extends LightningElement {
+const ROW_ACTIONS = [
+    { label: 'View Candidate', name: 'view'},
+    { label: 'Create placement', name: 'placement'}
+];
+export default class CandidateSearch extends NavigationMixin(LightningElement) {
 
     appName = "Talent Bridge";
     error;
@@ -69,7 +75,7 @@ export default class CandidateSearch extends LightningElement {
     }
 
     get columns(){
-        return this.visibleFields
+        const dataColumns = this.visibleFields
         .map((f)=> this.allColumns.find((c) => c.fieldName === f))
         .filter(Boolean)
         .map((c)=> ({
@@ -78,6 +84,40 @@ export default class CandidateSearch extends LightningElement {
             type: c.type,
             sortable: c.sortable
         }));
+        return [
+            ...dataColumns,
+            { type: 'action', typeAttributes: { rowActions: ROW_ACTIONS, menuAlignment: 'right' }}
+        ];
+    }
+
+    async handleRowAction(event){
+        const { action, row } = event.detail;
+
+        if(action.name === 'view'){
+            this[NavigationMixin.Navigate]({
+                type: 'standard__recordPage',
+                attributes: {
+                    recordId: row.Id,
+                    objectApiName: 'Candidate__c',
+                    actionName: 'view'
+                }
+            });
+        }else if(action.name === 'placement'){
+        
+            const result = await PlacementModal.open({
+                size: 'small',
+                description: 'Create a placement for this candidate',
+                candidateId: row.Id,
+                candidateName: row.Full_Name__c
+            });
+            if(result && result.placementId){
+                this.dispatchEvent(new ShowToastEvent({
+                    title: 'Placement created',
+                    message: `${row.Full_Name__c} was added to the pipeline.`,
+                    variant: 'success'
+                }));
+            }
+        }
     }
 
     @wire(getObjectInfo, {objectApiName: CANDIDATE_OBJECT})

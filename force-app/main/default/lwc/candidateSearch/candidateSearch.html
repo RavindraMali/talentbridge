@@ -25,7 +25,9 @@
                 <div class="slds-text-color_weak">No candidates match your search.</div>
             </template>
             <template lwc:else>
-                <lightning-datatable key-field="Id" data={candidates} columns={columns} sorted-by={sortedBy} sorted-direction={sortedDirection} onsort={handleSort} hide-checkbox-column>
+                <lightning-datatable key-field="Id" data={candidates} columns={columns} sorted-by={sortedBy} sorted-direction={sortedDirection} onsort={handleSort} 
+                onrowaction={handleRowAction}
+                hide-checkbox-column>
                 </lightning-datatable>
             </template>
         </div>
