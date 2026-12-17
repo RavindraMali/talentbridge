@@ -90,6 +90,16 @@
         <default>false</default>
         <label>SQL</label>
     </customValue>
+    <customValue>
+        <fullName>Apex</fullName>
+        <default>false</default>
+        <label>Apex</label>
+    </customValue>
+    <customValue>
+        <fullName>LWC</fullName>
+        <default>false</default>
+        <label>LWC</label>
+    </customValue>
     <masterLabel>skill set</masterLabel>
     <sorted>true</sorted>
 </GlobalValueSet>
