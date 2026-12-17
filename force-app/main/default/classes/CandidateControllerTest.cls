@@ -8,6 +8,12 @@ private class CandidateControllerTest {
         };
     }
 
+    @IsTest
+    static void columnConfigReturnsActiveColumns() {
+        List<CandidateController.ColumnConfig> cols = CandidateController.getColumnConfig();
+        Assert.isFalse(cols.isEmpty(), 'Column metadata records should be deployed');
+    }
+
     @isTest
     static void searchBytermReturnsMatch(){
         List<Candidate__c> result = CandidateController.searchCandidates('Asha', '');

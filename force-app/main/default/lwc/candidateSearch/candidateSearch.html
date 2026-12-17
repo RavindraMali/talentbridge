@@ -1,7 +1,34 @@
 <template>
     <lightning-card title="Candidate Search" icon-name="standard:people" >
-        <div class="slds-var-p-around_medium">
-            Hello, {appName}!
+
+        <div class="slds-var-p-horizontal_medium">
+            <div class="slds-grid slds-gutters slds-wrap">
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                    <lightning-input type="search" label="Search by name or email" onchange={handleSearchChange}>
+                    </lightning-input>
+                </div>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                    <lightning-combobox label="Location" value={location} options={locationOptions}
+                        placeholder="All Locations" onchange={handleLocationChanges} >
+                    </lightning-combobox>
+                </div>
+            </div>
         </div>
+        <div class="slds-var-p-around_medium slds-is-relative">
+            <template lwc:if={isLoading}>
+                <lightning-spinner alternative-text="Loading Candidates" size="small"></lightning-spinner>
+            </template>
+            <template lwc:if={error}>
+                <div class="slds-text-color_error">{error}</div>
+            </template>
+            <template lwc:elseif={hasNoResults}>
+                <div class="slds-text-color_weak">No candidates match your search.</div>
+            </template>
+            <template lwc:else>
+                <lightning-datatable key-field="Id" data={candidates} columns={columns} sorted-by={sortedBy} sorted-direction={sortedDirection} onsort={handleSort} hide-checkbox-column>
+                </lightning-datatable>
+            </template>
+        </div>
+        
     </lightning-card>
 </template>
