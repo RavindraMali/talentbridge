@@ -21,6 +21,7 @@
     </types>
     <types>
         <members>Placement_Set_Unique_Key</members>
+        <members>Requisition_Clousure</members>
         <name>Flow</name>
     </types>
     <types>
