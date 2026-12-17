@@ -26,7 +26,7 @@ public with sharing class CandidateController {
     @AuraEnabled(Cacheable=True)
     public static List<Candidate__c> searchCandidates(String searchTerm, String location){
 
-        Set<String> fields = new Set<String>{'Id'};
+        Set<String> fields = new Set<String>{'Id', 'Full_Name__c'};
         for(Candidate_Column__mdt m : activeColumns()){
             fields.add(m.Field_API_Name__c);
         }

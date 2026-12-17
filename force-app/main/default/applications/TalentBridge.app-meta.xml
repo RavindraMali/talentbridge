@@ -14,6 +14,7 @@
     <label>TalentBridge</label>
     <navType>Standard</navType>
     <tabs>Candidate__c</tabs>
+    <tabs>Candidate_Search</tabs>
     <tabs>Job_Requisition__c</tabs>
     <tabs>Placement__c</tabs>
     <uiType>Lightning</uiType>

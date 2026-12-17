@@ -23,6 +23,10 @@
                 <behavior>Readonly</behavior>
                 <field>Filled_Positions__c</field>
             </layoutItems>
+            <layoutItems>
+                <behavior>Required</behavior>
+                <field>Title__c</field>
+            </layoutItems>
         </layoutColumns>
         <layoutColumns>
             <layoutItems>
